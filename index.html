@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Japón | Inicio</title>
+  <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Saltar al contenido</a>
+
+  <header class="cabecera" role="banner">
+    <div class="contenedor cabecera-contenido">
+      <div class="logo" aria-hidden="false">
+        <a href="./index.html">
+          <img src="img/logo.png" alt="Logo del sitio - Japón Anime y Videojuegos">
+        </a>
+      </div>
+
+      <button class="menu-btn" aria-expanded="false" aria-controls="primary-menu" aria-label="Abrir menú">☰ Menú</button>
+
+      <nav id="primary-menu" class="menu" role="navigation" aria-label="Menú principal">
+        <ul>
+          <li><a class="activo" aria-current="page" href="./index.html">Inicio</a></li>
+          <li><a href="./pages/preguntas.html">Preguntas</a></li>
+          <li><a href="./pages/comunidad.html">Comunidad</a></li>
+          <li><a href="./pages/anime.html">Anime</a></li>
+          <li><a href="./pages/juegos.html">Juegos</a></li>
+          <li><a href="./pages/contactos.html">Contactos</a></li>
+          <li><a href="./pages/enlaces.html">Enlaces</a></li>
+          <li><a href="./pages/sesion.html">Sesión</a></li>
+          <li><a href="./pages/registro.html">Registro</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" role="main">
+    <section class="portada" aria-labelledby="portada-title">
+      <img src="img/hero.jpeg" alt="Fotografía de portada">
+      <div class="portada-titulo" id="portada-title">
+        <h1>JAPÓN</h1>
+        <p>Anime y Videojuegos</p>
+      </div>
+    </section>
+
+    <p id="mensaje-dinamico" class="mensaje"></p>
+
+    <section class="slider-contenedor">
+      <img id="slide" src="img/gal1.jpeg" alt="Slider de imágenes Japón">
+      <div class="slider-controles">
+        <button id="prev">◀</button>
+        <button id="next">▶</button>
+      </div>
+    </section>
+
+    <section class="bloque" aria-labelledby="noticias-title">
+      <h2 id="noticias-title">Noticias</h2>
+      <div class="contenedor fila">
+        <article class="col" aria-labelledby="noticia-1">
+          <figure>
+            <img src="img/gal1.jpeg" alt="Evento anime">
+            <figcaption id="noticia-1">En desarrollo nueva consola Play Station.</figcaption>
+          </figure>
+        </article>
+
+        <article class="col" aria-labelledby="noticia-2">
+          <figure>
+            <img src="img/gal2.jpeg" alt="Videojuego japonés">
+            <figcaption id="noticia-2">Esta generación depende más de los Video Juegos?</figcaption>
+          </figure>
+        </article>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="pie" role="contentinfo">
+    <div class="contenedor columnas">
+      <div class="caja">
+        <h4>Nosotros</h4>
+        <ul>
+          <li>Quiénes somos</li>
+          <li>Misión</li>
+          <li>Visión</li>
+        </ul>
+      </div>
+      <div class="caja">
+        <h4>Usos</h4>
+        <ul>
+          <li>Anime</li>
+          <li>Videojuegos</li>
+          <li>Comunidad</li>
+        </ul>
+      </div>
+      <div class="caja">
+        <h4>Explorar</h4>
+        <ul>
+          <li>Foros</li>
+          <li>Galerías</li>
+          <li>Eventos</li>
+        </ul>
+      </div>
+      <div class="caja">
+        <h4>Recursos</h4>
+        <ul>
+          <li>Blog</li>
+          <li>Ayuda</li>
+          <li>Soporte</li>
+        </ul>
+      </div>
+    </div>
+    <div class="contenedor copia">
+      © 2025 Eric Molina
+    </div>
+  </footer>
+
+  <script src="./js/script.js"></script>
+</body>
+</html>
